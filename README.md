@@ -1,25 +1,31 @@
-## Hi there 👋
 
-<!--
-**pankajtiwari-art/pankajtiwari-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 💫 Hi 👋, I'm Pankaj Tiwari
+**A Full stack developer|| Quantum security engineer|| Pankaj tiwari from India**
 
-Here are some ideas to get you started:
+Email Me 👉 ✉️ **goodknowledgeschool@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **I’m currently working on:** self employed 
+- 🌱 **I’m currently learning:** AI security 
+- 👯 **I’m looking to collaborate on:** none 
+- 🤔 **I’m looking for help with:** none
+- 💬 **Ask me about:** Collaboration, Tech Support
+- 📫 **How to reach me:** goodknowledgeschool@gmail.com
+- 😄 **Pronouns:** Mr. Tiwari
+- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pankaj_tiwari.0) 
 
 # 💻 Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
+
+<!-- Snake Game Repo View -->
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=pankajtiwari-art&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=pankajtiwari-art&theme=dark&hide_border=false)<br/>
