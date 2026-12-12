@@ -1,65 +1,49 @@
+# Hey, I'm Pankaj Tiwari <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 
-# 💫 Hi 👋, I'm Pankaj Tiwari
-**A Full stack developer|| Quantum security engineer|| Pankaj tiwari from India**
+**Full-Stack Developer** building polished, interactive experiences for the web.
 
-Email Me 👉 ✉️ **goodknowledgeschool@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+I combine creativity with code to turn ideas into immersive interfaces, real-time simulations, and useful digital tools. My work blends JavaScript, TypeScript, animation, 3D graphics, and a strong curiosity for how people think and interact.
 
-- 🔭 **I’m currently working on:** self employed 
-- 🌱 **I’m currently learning:** AI security 
-- 👯 **I’m looking to collaborate on:** none 
-- 🤔 **I’m looking for help with:** none
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** goodknowledgeschool@gmail.com
-- 😄 **Pronouns:** Mr. Tiwari
-- ⚡ **Fun fact:** I Love Tech and Tech Love Me
+- Building cinematic and interactive web experiences
+- Exploring **AI security**, modern web development, and quantum security concepts
+- Studying **psychology and philosophy** alongside software engineering
+- Open to collaboration, freelance projects, and thoughtful product ideas
 
-# 📊 GitHub Stats:
+## Featured Work
+
+| Project | What it does |
+| --- | --- |
+| [Cinematic Hand Magic](https://github.com/pankajtiwari-art/Cinematic-Hand-Magic-) | Real-time, camera-controlled particle experiences with gesture recognition and cinematic effects. |
+| [My Portfolio](https://my-portfolio-azure-pi-35.vercel.app) | My personal showcase of projects, experiments, and creative development work. |
+| [Neural Network Core](https://github.com/pankajtiwari-art/Neural-Network-Core---3D-Visualization) | An interactive 3D visualization of artificial neural networks. |
+| [Stellar Singularity](https://github.com/pankajtiwari-art/stellar-singularity-sim) | A cinematic, shader-driven 3D black hole simulation. |
+| [Galaxy Animation](https://github.com/pankajtiwari-art/Galaxy-Animation) | A procedurally generated 100,000-particle 3D galaxy. |
+
+## Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222222)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+## GitHub Activity
 
 <div align="center">
 
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pankajtiwari-art&theme=radical">
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pankajtiwari-art&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pankajtiwari-art&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=pankajtiwari-art&theme=radical">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pankajtiwari-art&theme=radical&utcOffset=8">
-<img height="169em" src="https://github-readme-stats.vercel.app/api?username=pankajtiwari-art&theme=radical&hide_border=false&include_all_commits=false&count_private=false">
-<img height="169em" src="https://github-readme-streak-stats.herokuapp.com/?user=pankajtiwari-art&theme=radical">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=pankajtiwari-art&theme=radical&hide_border=true&show_icons=true&include_all_commits=true&count_private=true" alt="Pankaj's GitHub stats">
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=pankajtiwari-art&theme=radical&hide_border=true" alt="Pankaj's contribution streak">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pankajtiwari-art&theme=radical&hide_border=true&layout=compact&langs_count=8" alt="Most used languages">
+<img height="170" src="https://github-profile-trophy.vercel.app/?username=pankajtiwari-art&theme=radical&no-frame=true&margin-w=8&row=1&column=4" alt="GitHub trophies">
 
 </div>
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pankajtiwari-art&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)<br>
-![](https://github-readme-stats.vercel.app/api?username=pankajtiwari-art&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=pankajtiwari-art&theme=dark&hide_border=false)
+## Let's Connect
 
+- Portfolio: [Visit my portfolio](https://my-portfolio-azure-pi-35.vercel.app)
+- Instagram: [@pankaj_tiwari.0](https://instagram.com/pankaj_tiwari.0)
+- Email: [goodknowledgeschool@gmail.com](mailto:goodknowledgeschool@gmail.com)
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pankaj_tiwari.0) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-
-<!-- Snake Game Repo View -->
-
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=pankajtiwari-art&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=pankajtiwari-art&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=pankajtiwari-art&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=pankajtiwari-art&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=pankajtiwari-art&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=pankajtiwari-art&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Open to interesting ideas, collaborations, and projects that deserve a memorable digital experience.
